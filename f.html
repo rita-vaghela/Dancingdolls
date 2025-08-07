@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dancing Dolls</title>
+  <style>
+    body {
+      margin: 0;
+      background-color: #fff0f5;
+      overflow: hidden;
+      font-family: Arial, sans-serif;
+    }
+
+    .background-text {
+      position: absolute;
+      top: 20px;
+      width: 100%;
+      text-align: center;
+      font-size: 40px;
+      font-weight: bold;
+      color: #ff69b4;
+      text-shadow: 2px 2px 5px #ff1493;
+      z-index: -1;
+    }
+
+    .doll {
+      position: absolute;
+      width: 130px;
+      animation: dance 2s infinite ease-in-out;
+    }
+
+    .doll img {
+      width: 100%;
+    }
+
+    /* Positioning each doll separately */
+    .doll1 { top: 100px; left: 50px; }
+    .doll2 { top: 180px; left: 220px; }
+    .doll3 { top: 130px; left: 390px; }
+    .doll4 { top: 200px; left: 560px; }
+    .doll5 { top: 110px; left: 730px; }
+    .doll6 { top: 190px; left: 900px; }
+    .doll7 { top: 140px; left: 1070px; }
+
+    @keyframes dance {
+      0%, 100% { transform: rotate(0deg) translateY(0); }
+      50% { transform: rotate(5deg) translateY(-15px); }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="background-text">Vaghela Rita Dayabhai enrollment no.72</div>
+  
+
+  <!-- 7 Dolls: Alternating GIFs -->
+  <div class="doll doll1"><img src="k.gif" alt="Doll 1"></div>
+  <div class="doll doll2"><img src="7b3f68a51919f51699b74df0002b8f41.gif" alt="Doll 2"></div>
+  <div class="doll doll3"><img src="k.gif" alt="Doll 3"></div>
+  <div class="doll doll4"><img src="7b3f68a51919f51699b74df0002b
+</body>
+</html>
